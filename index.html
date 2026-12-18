@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6fb">
+  <title>Lugares visitados | Entre lugares</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">e</span><span>entre lugares</span></a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a class="active" aria-current="page" href="index.html">Visitados</a>
+      <a href="fotos.html">Fotos</a>
+      <a href="por-conocer.html">Por conocer</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Pequeños momentos, buenos recuerdos</p>
+      <h1>Los lugares que<br><em>ya compartimos.</em></h1>
+      <p class="hero-copy">Un rincón para guardar paseos, conversaciones y esos sitios a los que siempre da gusto volver.</p>
+      <a class="text-link" href="fotos.html">Ver la biblioteca de fotos <span aria-hidden="true">→</span></a>
+      <span class="hero-decoration" aria-hidden="true">☁️</span>
+      <span class="hero-heart" aria-hidden="true">♡</span>
+    </section>
+
+    <section class="content-section" aria-labelledby="visited-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">El mapa de nuestros recuerdos</p>
+          <h2 id="visited-heading">Lugares visitados</h2>
+        </div>
+        <span class="section-count">01 / recuerdos</span>
+      </div>
+      <div class="empty-state" id="places-empty" hidden>
+        <span class="empty-icon" aria-hidden="true">⌖</span>
+        <h3>Aún no hay lugares para recordar.</h3>
+        <p>Este espacio se irá llenando de paseos y momentos compartidos.</p>
+      </div>
+      <div class="memory-grid" id="places-grid" aria-live="polite"></div>
+      <p class="status-message" id="site-status" role="status" hidden></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Hecho para guardar momentos.</span>
+    <span>Con cariño, sin prisa <span aria-hidden="true">♡</span></span>
+  </footer>
+</body>
+</html>

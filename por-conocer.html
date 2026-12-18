@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6fb">
+  <title>Por conocer | Entre lugares</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">e</span><span>entre lugares</span></a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="index.html">Visitados</a>
+      <a href="fotos.html">Fotos</a>
+      <a class="active" aria-current="page" href="por-conocer.html">Por conocer</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-compact">
+      <p class="eyebrow">Siempre hay un próximo paseo</p>
+      <h1>La lista de<br><em>lo que nos espera.</em></h1>
+      <p class="hero-copy">Ideas de lugares para descubrir algún día, sin apuro y a su propio ritmo.</p>
+      <span class="hero-decoration" aria-hidden="true">☁️</span>
+      <span class="hero-heart" aria-hidden="true">♡</span>
+    </section>
+
+    <section class="content-section" aria-labelledby="wishlist-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Ideas para otro día</p>
+          <h2 id="wishlist-heading">Lugares por conocer</h2>
+        </div>
+        <span class="section-count">03 / planes</span>
+      </div>
+
+      <div class="empty-state" id="wishlist-empty" hidden>
+        <span class="empty-icon" aria-hidden="true">☁️</span>
+        <h3>Aún no hay planes en la lista.</h3>
+        <p>Las ideas para sus próximos paseos aparecerán aquí.</p>
+      </div>
+      <div class="memory-grid" id="wishlist-grid" aria-live="polite"></div>
+      <p class="status-message" id="site-status" role="status" hidden></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Hecho para guardar momentos.</span>
+    <span>Con cariño, sin prisa <span aria-hidden="true">♡</span></span>
+  </footer>
+</body>
+</html>

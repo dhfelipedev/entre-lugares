@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6fb">
+  <title>Biblioteca de fotos | Entre lugares</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">e</span><span>entre lugares</span></a>
+    <nav class="site-nav" aria-label="Navegación principal">
+      <a href="index.html">Visitados</a>
+      <a class="active" aria-current="page" href="fotos.html">Fotos</a>
+      <a href="por-conocer.html">Por conocer</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero hero-compact">
+      <p class="eyebrow">Instantes que merecen quedarse</p>
+      <h1>Una pequeña<br><em>cápsula del tiempo.</em></h1>
+      <p class="hero-copy">Fotos de paseos, sonrisas espontáneas y días que se sienten bien.</p>
+      <span class="hero-decoration" aria-hidden="true">☁️</span>
+      <span class="hero-heart" aria-hidden="true">♡</span>
+    </section>
+
+    <section class="content-section" aria-labelledby="photos-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Nuestra colección</p>
+          <h2 id="photos-heading">Biblioteca de fotos</h2>
+        </div>
+        <span class="section-count">02 / momentos</span>
+      </div>
+      <div class="photo-tools">
+        <label for="photo-place-filter">Filtrar por lugar visitado</label>
+        <select id="photo-place-filter">
+          <option value="all">Todos los lugares</option>
+        </select>
+        <span id="photo-count" class="photo-count" aria-live="polite"></span>
+      </div>
+      <div class="empty-state" id="photos-empty" hidden>
+        <span class="empty-icon" aria-hidden="true">▧</span>
+        <h3>Aún no hay fotos en la colección.</h3>
+        <p>Los momentos que se compartan aparecerán aquí.</p>
+      </div>
+      <div class="empty-state filter-empty" id="filter-empty" hidden>
+        <span class="empty-icon" aria-hidden="true">♡</span>
+        <h3>No hay fotos para este lugar todavía.</h3>
+        <p>Prueba con otro lugar o muestra toda la biblioteca.</p>
+      </div>
+      <div class="photo-grid" id="photos-grid" aria-live="polite"></div>
+      <p class="status-message" id="site-status" role="status" hidden></p>
+    </section>
+  </main>
+
+  <dialog class="image-viewer" id="image-viewer" aria-label="Imagen ampliada">
+    <button class="image-viewer-close" id="image-viewer-close" type="button" aria-label="Cerrar imagen ampliada">×</button>
+    <img id="image-viewer-image" alt="">
+    <p id="image-viewer-caption"></p>
+  </dialog>
+
+  <footer class="site-footer">
+    <span>Hecho para guardar momentos.</span>
+    <span>Con cariño, sin prisa <span aria-hidden="true">♡</span></span>
+  </footer>
+</body>
+</html>
