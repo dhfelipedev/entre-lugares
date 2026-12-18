@@ -15,6 +15,7 @@
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
+a, button, select, input { -webkit-tap-highlight-color: transparent; }
 
 body {
   margin: 0;
@@ -269,11 +270,13 @@ code { padding: 2px 5px; border-radius: 3px; background: #f6e8f0; color: var(--i
 
 .photo-tools { display: flex; align-items: center; gap: 12px; margin: 0 0 24px; }
 .photo-tools label { color: var(--ink); font-size: 13px; font-weight: 600; }
-.photo-tools select { min-width: 220px; min-height: 42px; padding: 0 36px 0 12px; border: 1px solid var(--line); border-radius: 999px; background: linear-gradient(120deg, #fff, #fff5fa); color: var(--ink); font: inherit; font-size: 13px; }
-.photo-tools select:focus-visible { outline: 3px solid rgba(128, 81, 143, .35); outline-offset: 2px; }
+.photo-tools select { min-width: 220px; min-height: 42px; padding: 0 36px 0 12px; border: 1px solid var(--line); border-radius: 999px; background: linear-gradient(120deg, #fff, #fff5fa); color: var(--ink); accent-color: var(--purple); font: inherit; font-size: 13px; }
+.photo-tools select:focus { outline: 2px solid rgba(128, 81, 143, .45); outline-offset: 2px; }
+.photo-tools option:checked { background: var(--purple); color: white; }
+.site-nav a:focus-visible, .photo-open:focus-visible, button:focus-visible { outline: 3px solid rgba(128, 81, 143, .45); outline-offset: 3px; }
 .photo-count { margin-left: auto; color: var(--muted); font-size: 12px; }
 
-.image-viewer { position: relative; width: min(94vw, 1100px); max-width: 94vw; max-height: 94vh; padding: 48px 18px 16px; overflow: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--white); color: var(--ink); }
+.image-viewer { position: fixed; inset: 0; width: min(94vw, 1100px); max-width: 94vw; max-height: 94vh; margin: auto; padding: 48px 18px 16px; overflow: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--white); color: var(--ink); }
 .image-viewer::backdrop { background: rgba(37, 22, 42, .82); backdrop-filter: blur(3px); }
 .image-viewer img { display: block; max-width: 100%; max-height: 78vh; margin: 0 auto; border-radius: 4px; object-fit: contain; }
 .image-viewer p { margin: 12px 0 0; color: var(--muted); text-align: center; font-family: "Playfair Display", Georgia, serif; font-size: 18px; }

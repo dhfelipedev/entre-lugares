@@ -91,7 +91,13 @@ function loadPhotos() {
   const viewerCaption = document.querySelector("#image-viewer-caption");
   const placeFilter = document.querySelector("#photo-place-filter");
   const photoCount = document.querySelector("#photo-count");
+  let galleryScrollY = 0;
+  const restoreGalleryScroll = () => {
+    requestAnimationFrame(() => window.scrollTo(0, galleryScrollY));
+  };
+
   document.querySelector("#image-viewer-close").addEventListener("click", () => viewer.close());
+  viewer.addEventListener("close", restoreGalleryScroll);
 
   viewer.addEventListener("click", (event) => {
     if (event.target === viewer) viewer.close();
@@ -130,10 +136,12 @@ function loadPhotos() {
       image.loading = "lazy";
       openButton.append(image);
       openButton.addEventListener("click", () => {
+        galleryScrollY = window.scrollY;
         viewerImage.src = photo.src;
         viewerImage.alt = image.alt;
         viewerCaption.textContent = photo.caption || "Un momento para recordar";
         viewer.showModal();
+        restoreGalleryScroll();
       });
       figure.append(openButton);
 
